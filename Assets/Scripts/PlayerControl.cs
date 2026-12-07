@@ -30,7 +30,7 @@ public class PlayerControl : MonoBehaviour
     private int totalKeyCount;
     private float timer;
     private bool alive;
-    private int ammoAmount = 30;
+    [SerializeField] private int ammoAmount = 30;
     private float nextFireTime = 0f;
 
     // Jump Method

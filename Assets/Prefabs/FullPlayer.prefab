@@ -1159,6 +1159,14 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8090252745243528016, guid: b8b49a163c4da01419da2e867f8dc920, type: 3}
+      propertyPath: fireRate
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8090252745243528016, guid: b8b49a163c4da01419da2e867f8dc920, type: 3}
+      propertyPath: ammoAmount
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 8090252745243528016, guid: b8b49a163c4da01419da2e867f8dc920, type: 3}
       propertyPath: restartBtn
       value: 
       objectReference: {fileID: 7455740410406748613}
